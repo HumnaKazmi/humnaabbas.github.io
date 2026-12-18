@@ -1,0 +1,261 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f7fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+.planner-header {
+    background-color: #ffffff;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+.planner-logo {
+    color: #7662a8;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.planner-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.planner-header nav a {
+    text-decoration: none;
+    color: #444;
+    font-size: 14px;
+}
+
+.planner-header nav a:hover,
+.planner-header nav a.active {
+    color: #8068b5;
+    font-weight: bold;
+}
+
+/* Main Container */
+.planner-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+/* Hero Section */
+.planner-hero {
+    background: linear-gradient(135deg, #e9e1fa, #e4f3ed);
+    text-align: center;
+    padding: 55px 20px;
+    border-radius: 18px;
+    margin-bottom: 30px;
+}
+
+.planner-tag {
+    color: #7963a8;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.planner-hero h1 {
+    font-size: 36px;
+    color: #51436e;
+    margin: 10px 0;
+}
+
+.planner-hero p {
+    color: #555;
+}
+
+/* Cards */
+.planner-card {
+    background-color: white;
+    padding: 28px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.planner-card h2 {
+    color: #6e5a98;
+    margin-bottom: 8px;
+}
+
+.section-description {
+    color: #777;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Priorities */
+.priority-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.priority-list label {
+    background-color: #f3effb;
+    padding: 15px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.priority-list input {
+    margin-right: 8px;
+    accent-color: #8068b5;
+}
+
+/* Timetable */
+.schedule-table {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.schedule-row {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 15px;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.schedule-heading {
+    background-color: #eee8fa;
+    color: #5e4b83;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.class-label,
+.study-label,
+.break-label {
+    padding: 5px 10px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.class-label {
+    background-color: #e5e9ff;
+    color: #4d5d9b;
+}
+
+.study-label {
+    background-color: #e2f4e9;
+    color: #387451;
+}
+
+.break-label {
+    background-color: #fff0df;
+    color: #a36b2e;
+}
+
+/* Break Section */
+.break-section {
+    background-color: #eef8f1;
+}
+
+.break-section h2 {
+    color: #47775a;
+}
+
+.break-tips {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.break-item {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.break-item span {
+    font-size: 30px;
+}
+
+.break-item h3 {
+    color: #527b61;
+    margin: 8px 0;
+}
+
+.break-item p {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Reminder */
+.planner-reminder {
+    background-color: #eee8fa;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.planner-reminder h2 {
+    color: #66518e;
+    margin-bottom: 8px;
+}
+
+/* Footer */
+.planner-footer {
+    background-color: #665582;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 700px) {
+
+    .planner-header {
+        flex-direction: column;
+    }
+
+    .planner-header nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .planner-hero h1 {
+        font-size: 27px;
+    }
+
+    .priority-list {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule-row {
+        grid-template-columns: 1fr 1.5fr 1fr;
+        gap: 7px;
+        font-size: 12px;
+        padding: 12px 5px;
+    }
+
+    .break-tips {
+        grid-template-columns: 1fr;
+    }
+}
