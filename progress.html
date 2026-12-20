@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Progress | SSS</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Trebuchet MS',Arial;background:linear-gradient(135deg,#f0eaff,#e5f5ff,#e4f8ed);color:#514b70}
+header{text-align:center;padding:30px;background:#ffffffc9}
+h1,h2{color:#8066ae}
+nav{position:sticky;top:0;background:#e9ddf8;padding:14px;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;z-index:5}
+nav a{background:white;padding:10px 14px;border-radius:25px;text-decoration:none;color:#69578e;font-weight:bold}
+nav a:hover{background:#bba6e5;color:white}
+section{text-align:center;padding:35px 5%}
+.box{background:white;max-width:750px;margin:20px auto;padding:30px;border-radius:25px;box-shadow:0 6px 20px #b8b0d255}
+input[type=number]{padding:12px;border:2px solid #d8c9ed;border-radius:12px;width:110px}
+button{border:0;background:#9580c9;color:white;padding:12px 22px;border-radius:20px;cursor:pointer}
+.bar{background:#e8e2f4;height:24px;border-radius:20px;overflow:hidden;margin:15px 0}
+.fill{height:100%;width:0;background:linear-gradient(90deg,#a994dc,#85c5db,#85c9a7);transition:width .5s}
+footer{text-align:center;padding:25px;background:#e9ddf8}
+</style>
+</head>
+<body>
+<header><h1>📊 MY PROGRESS</h1><p>Every Small Achievement Matters! 🌟</p></header>
+<nav>
+<a href="index.html">🏠 Home</a><a href="study.html">📚 Study</a><a href="stress.html">🧘 Stress</a><a href="sleep.html">🌙 Sleep</a><a href="planner.html">📅 Planner</a><a href="progress.html">📊 Progress</a><a href="resources.html">📖 Resources</a><a href="about.html">💜 About Us</a>
+</nav>
+<section>
+<div class="box">
+<h2>🌸 Track Your Weekly Goals</h2>
+<p>Enter how many goals you completed out of your planned goals.</p>
+<p>Completed goals: <input type="number" id="done" min="0" value="0"></p>
+<p>Total goals: <input type="number" id="total" min="1" value="10"></p>
+<button onclick="calculate()">Update My Progress ✨</button>
+<h2 id="percent">0% Completed</h2>
+<div class="bar"><div class="fill" id="fill"></div></div>
+<p id="message">Every journey starts with one step!</p>
+</div>
+<div class="box">
+<h2>🏆 My Achievement Badges</h2>
+<p>📚 Study Champion — Complete your study goals.</p>
+<p>🌙 Sleep Star — Follow a healthy sleep routine.</p>
+<p>🧘 Calm Mind — Practice relaxation regularly.</p>
+<p>🌿 Planning Pro — Organize your weekly tasks.</p>
+</div>
+<div class="box">
+<h2>💜 Keep Going!</h2>
+<p>Progress is not about being perfect. It is about becoming better every day.</p>
+<div style="font-size:45px">🏆 ⭐ 🦋 🌸</div>
+</div>
+</section>
+<footer>📊 Your Progress, Your Success!</footer>
+<script>
+function calculate(){
+let d=Number(document.getElementById("done").value);
+let t=Number(document.getElementById("total").value);
+if(t<=0||d<0||d>t){alert("Enter valid numbers. Completed goals cannot exceed total goals.");return}
+let p=Math.round(d/t*100);
+document.getElementById("percent").textContent=p+"% Completed";
+document.getElementById("fill").style.width=p+"%";
+document.getElementById("message").textContent=p===100?"Amazing! You completed all your goals! 🏆":p>=70?"Wonderful progress! Keep going! 🌸":p>=40?"Good work! Every step counts! 💜":"Keep trying! You can do it! 🌿";
+}
+</script>
+</body></html>
