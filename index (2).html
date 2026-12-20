@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Momina's Dream Study World</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(135deg,#fff0f6,#eee7ff,#e2f6ff);
+    color: #51405f;
+    overflow-x: hidden;
+}
+
+header {
+    background: rgba(255,255,255,0.85);
+    padding: 22px;
+    text-align: center;
+    box-shadow: 0 4px 20px #d9c4ed;
+}
+
+header h1 {
+    color: #bd6caa;
+    font-size: 35px;
+}
+
+header p {
+    margin-top: 8px;
+    color: #80648e;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 18px;
+    position: sticky;
+    top: 0;
+    background: #fcecf7;
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    color: #875b91;
+    background: white;
+    padding: 11px 20px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #d9b5e9;
+    color: white;
+    transform: translateY(-4px);
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+    background: linear-gradient(120deg,#f9d9ec,#e4d8ff,#d9f1ff);
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: #995b9d;
+    animation: appear 2s ease;
+}
+
+.hero p {
+    margin: 20px auto;
+    max-width: 650px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.main-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #c27bb6;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #9264b5;
+    transform: scale(1.08);
+}
+
+section {
+    padding: 55px 7%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 30px;
+    color: #a65f9c;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: rgba(255,255,255,0.9);
+    padding: 28px;
+    border-radius: 25px;
+    box-shadow: 0 7px 20px #decce9;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-12px) rotate(1deg);
+    box-shadow: 0 12px 25px #cba8df;
+}
+
+.card .emoji {
+    font-size: 48px;
+}
+
+.card h3 {
+    color: #a15c9e;
+    margin: 15px 0;
+}
+
+.card p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.card a {
+    display: inline-block;
+    background: #e9d4f5;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #80528f;
+}
+
+.study-box {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    max-width: 700px;
+    margin: auto;
+    box-shadow: 0 5px 20px #decce9;
+}
+
+.flashcard {
+    background: linear-gradient(120deg,#f9d6eb,#e5d9ff);
+    padding: 40px 20px;
+    border-radius: 20px;
+    font-size: 23px;
+    margin: 20px 0;
+    min-height: 120px;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.flashcard:hover {
+    transform: scale(1.03);
+}
+
+button {
+    background: #b97ab9;
+    color: white;
+    border: none;
+    padding: 12px 23px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 8px;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #865b9f;
+}
+
+.quote {
+    background: linear-gradient(120deg,#f7d9eb,#e5ddff);
+    padding: 45px 20px;
+    border-radius: 25px;
+    font-size: 22px;
+    line-height: 1.7;
+}
+
+footer {
+    text-align: center;
+    background: #eedcf0;
+    padding: 30px;
+    color: #865b91;
+}
+
+.flower {
+    position: fixed;
+    top: -30px;
+    z-index: 20;
+    pointer-events: none;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+@keyframes appear {
+    from {opacity: 0; transform: translateY(25px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@media(max-width:600px) {
+    .hero h2 {font-size: 29px;}
+    header h1 {font-size: 27px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 Momina's Dream Study World 🌸</h1>
+    <p>Aesthetic Learning • Creativity • Dreams • Success</p>
+</header>
+
+<nav>
+    <a href="#home">🏠 Home</a>
+    <a href="#about">💗 About</a>
+    <a href="#subjects">📚 Study Pages</a>
+    <a href="#flashcards">✨ Flashcards</a>
+    <a href="#motivation">🌷 Motivation</a>
+</nav>
+
+<div class="hero" id="home">
+    <h2>Welcome to My Beautiful Study World! 🎀</h2>
+    <p>
+        Hello! I am <b>Momina Inam</b>.
+        Welcome to my creative learning website.
+        Explore interesting subjects, learn new things,
+        test your knowledge and make studying enjoyable!
+    </p>
+    <a href="#subjects" class="main-btn">Explore My Study World ✨</a>
+</div>
+
+<section id="about">
+    <h2 class="section-title">🌷 About My Website 🌷</h2>
+    <div class="study-box">
+        <h3>💖 Learning With Creativity</h3>
+        <p>
+            This website is designed to make learning easy,
+            attractive and enjoyable. It includes study sections,
+            colourful cards, interactive flashcards and motivational
+            messages to encourage students.
+        </p>
+        <br>
+        <p>✨ Dream Big | Study Hard | Shine Bright ✨</p>
+    </div>
+</section>
+
+<section id="subjects">
+    <h2 class="section-title">📚 Explore Study Pages</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">💻</div>
+            <h3>Computer Science</h3>
+            <p>Explore computer basics, programming concepts and technology.</p>
+            <a href="#computer">Open Study Page →</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧠</div>
+            <h3>Psychology</h3>
+            <p>Discover human behaviour, emotions and interesting facts.</p>
+            <a href="#psychology">Open Study Page →</a>
+        </div>
+
+        <div class="card">
+            <div class="emoji">📐</div>
+            <h3>Mathematics</h3>
+            <p>Learn formulas, calculations and mathematical concepts.</p>
+            <a href="#math">Open Study Page →</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="computer">
+    <h2 class="section-title">💻 Computer Science Corner</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="emoji">🖥️</div>
+            <h3>Computer Basics</h3>
+            <p>A computer is an electronic device that processes data and produces information.</p>
+        </div>
+        <div class="card">
+            <div class="emoji">⌨️</div>
+            <h3>Programming</h3>
+            <p>Programming means writing instructions that tell a computer what to do.</p>
+        </div>
+        <div class="card">
+            <div class="emoji">🌐</div>
+            <h3>Internet</h3>
+            <p>The internet connects computers and allows people to share information.</p>
+        </div>
+    </div>
+</section>
+
+<section id="psychology">
+    <h2 class="section-title">🧠 Psychology Corner</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="emoji">😊</div>
+            <h3>Emotions</h3>
+            <p>Emotions are feelings that influence how people think and behave.</p>
+        </div>
+        <div class="card">
+            <div class="emoji">💭</div>
+            <h3>Human Behaviour</h3>
+            <p>Human behaviour describes how people act and respond to situations.</p>
+        </div>
+        <div class="card">
+            <div class="emoji">❤️</div>
+            <h3>Mental Processes</h3>
+            <p>Thinking, learning, remembering and understanding are mental processes.</p>
+        </div>
+    </div>
+</section>
+
+<section id="math">
+    <h2 class="section-title">📐 Mathematics Corner</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="emoji">➕</div>
+            <h3>Basic Operations</h3>
+            <p>Addition, subtraction, multiplication and division.</p>
+        </div>
+        <div class="card">
+            <div class="emoji">📏</div>
+            <h3>Measurements</h3>
+            <p>Learn about length, weight, time and unit conversions.</p>
+        </div>
+        <div class="card">
+            <div class="emoji">🔢</div>
+            <h3>Formulas</h3>
+            <p>Mathematical formulas help us solve problems easily.</p>
+        </div>
+    </div>
+</section>
+
+<section id="flashcards">
+    <h2 class="section-title">✨ Interactive Flashcards ✨</h2>
+    <div class="study-box">
+        <p>Click the card to reveal its answer!</p>
+        <div class="flashcard" id="flashcard" onclick="flipCard()">
+            What is HTML?
+        </div>
+        <button onclick="previousCard()">⬅ Previous</button>
+        <button onclick="nextCard()">Next ➡</button>
+    </div>
+</section>
+
+<section id="motivation">
+    <h2 class="section-title">🌸 Daily Motivation 🌸</h2>
+    <div class="quote">
+        "Believe in yourself. Every small step brings you
+        closer to your dreams." 💗
+        <br><br>
+        🌟 You are capable of amazing things! 🌟
+    </div>
+</section>
+
+<footer>
+    <h3>🌷 Made With Love by Momina Inam 🌷</h3>
+    <p>Dream • Learn • Grow • Shine ✨</p>
+    <p>© 2026 My Dream Study World</p>
+</footer>
+
+<script>
+const questions = [
+    ["What is HTML?", "HTML stands for HyperText Markup Language."],
+    ["What is CPU?", "CPU stands for Central Processing Unit."],
+    ["What is Psychology?", "Psychology is the scientific study of mind and behaviour."],
+    ["What is an algorithm?", "An algorithm is a step-by-step procedure to solve a problem."],
+    ["What is a variable?", "A variable is a named storage location for data."]
+];
+
+let current = 0;
+let showingAnswer = false;
+
+function showCard() {
+    document.getElementById("flashcard").innerText =
+        showingAnswer ? questions[current][1] : questions[current][0];
+}
+
+function flipCard() {
+    showingAnswer = !showingAnswer;
+    showCard();
+}
+
+function nextCard() {
+    current = (current + 1) % questions.length;
+    showingAnswer = false;
+    showCard();
+}
+
+function previousCard() {
+    current = (current - 1 + questions.length) % questions.length;
+    showingAnswer = false;
+    showCard();
+}
+
+// Floating flower animation
+const flowers = ["🌸","🌷","✨","💗","⭐","🦋"];
+
+function createFlower() {
+    const flower = document.createElement("div");
+    flower.className = "flower";
+    flower.innerText = flowers[Math.floor(Math.random()*flowers.length)];
+    flower.style.left = Math.random()*100 + "vw";
+    flower.style.animationDuration = (5 + Math.random()*6) + "s";
+    flower.style.fontSize = (15 + Math.random()*18) + "px";
+
+    document.body.appendChild(flower);
+
+    setTimeout(() => flower.remove(), 11000);
+}
+
+setInterval(createFlower, 700);
+</script>
+
+</body>
+</html>
