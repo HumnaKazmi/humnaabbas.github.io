@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stress Management | SSS</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Trebuchet MS',Arial;background:linear-gradient(135deg,#f0eaff,#e5f5ff,#e4f8ed);color:#514b70}
+header{text-align:center;padding:30px;background:#ffffffc9}
+h1,h2{color:#8066ae}
+nav{position:sticky;top:0;background:#e9ddf8;padding:14px;display:flex;justify-content:center;flex-wrap:wrap;gap:8px;z-index:5}
+nav a{background:white;padding:10px 14px;border-radius:25px;text-decoration:none;color:#69578e;font-weight:bold}
+nav a:hover{background:#bba6e5;color:white}
+section{text-align:center;padding:35px 5%}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;padding:25px;border-radius:24px;box-shadow:0 6px 20px #b8b0d255;transition:.3s}
+.card:hover{transform:translateY(-8px)}
+.sticker{font-size:43px}
+button{border:0;background:#9580c9;color:white;padding:13px 22px;border-radius:25px;cursor:pointer}
+.box{background:linear-gradient(120deg,#e7dcff,#dff3ff);padding:30px;border-radius:25px;max-width:650px;margin:20px auto}
+footer{text-align:center;padding:25px;background:#e9ddf8}
+</style>
+</head>
+<body>
+<header><h1>🧘 STRESS LESS</h1><p>Relax Your Mind • Refresh Your Energy 🌿</p></header>
+<nav>
+<a href="index.html">🏠 Home</a><a href="study.html">📚 Study</a><a href="stress.html">🧘 Stress</a><a href="sleep.html">🌙 Sleep</a><a href="planner.html">📅 Planner</a><a href="progress.html">📊 Progress</a><a href="resources.html">📖 Resources</a><a href="about.html">💜 About Us</a>
+</nav>
+<section>
+<h2>🌸 Understand and Manage Stress</h2>
+<p>Stress can affect concentration, mood and daily routines. Healthy habits can help us cope.</p>
+<div class="cards">
+<div class="card"><div class="sticker">🌬️</div><h3>Deep Breathing</h3><p>Breathe in gently, then breathe out slowly. Repeat comfortably.</p></div>
+<div class="card"><div class="sticker">🚶</div><h3>Take a Walk</h3><p>Enjoy a short walk and give your mind a refreshing break.</p></div>
+<div class="card"><div class="sticker">🎵</div><h3>Listen to Music</h3><p>Enjoy calming music and spend a few moments relaxing.</p></div>
+<div class="card"><div class="sticker">📝</div><h3>Write Your Thoughts</h3><p>Journaling can help you organize your feelings and thoughts.</p></div>
+<div class="card"><div class="sticker">💬</div><h3>Talk to Someone</h3><p>Share your concerns with someone you trust.</p></div>
+<div class="card"><div class="sticker">🌿</div><h3>Take a Break</h3><p>Pause your work and do something peaceful.</p></div>
+</div>
+</section>
+<section>
+<h2>💜 One-Minute Breathing Activity</h2>
+<div class="box">
+<h3 id="breath">Ready to relax?</h3>
+<p id="instruction">Sit comfortably and prepare for a gentle breathing exercise.</p>
+<button onclick="startBreathing()">Start Exercise 🌸</button>
+</div>
+</section>
+<section><div class="box"><h2>✨ Positive Reminder</h2><p>You are allowed to rest. You are allowed to ask for help. One step at a time is enough.</p></div></section>
+<footer>🌿 Breathe • Relax • Believe | SSS Management</footer>
+<script>
+let timer;
+function startBreathing(){
+clearInterval(timer);
+let step=0;
+let words=[["Breathe In 🌸","Gently breathe in"],["Breathe Out 🦋","Slowly breathe out"]];
+function change(){
+document.getElementById("breath").innerText=words[step%2][0];
+document.getElementById("instruction").innerText=words[step%2][1];
+step++;
+if(step===12){clearInterval(timer);document.getElementById("breath").innerText="Wonderful! 💜";document.getElementById("instruction").innerText="You completed your breathing activity."}
+}
+change();timer=setInterval(change,5000);
+}
+</script>
+</body></html>
